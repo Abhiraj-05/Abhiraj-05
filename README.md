@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi 👋 I'm Abhiraj S
 
-<!--
-**Abhiraj-05/Abhiraj-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE (Core) | 1st Year Student  
+💻 Aspiring Software Developer | AI & Automation Enthusiast  
 
-Here are some ideas to get you started:
+I believe knowing concepts is not enough — **building with them is what matters**.  
+Currently focusing on strong fundamentals and real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Tech I’m Working With
+- **Languages:** Python, C
+- **Core CS:** Programming fundamentals, DSA (beginner)
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** App Development, AI-assisted tools, Automation, Startups
+
+---
+
+### 🌱 Currently Learning
+- Python for applications & automation  
+- C for core computer science fundamentals  
+- Git & GitHub for version control  
+- Problem-solving through mini projects  
+
+---
+
+### 🚀 Goals
+- Build consistent projects and document learning publicly  
+- Create AI-powered and automation-based applications  
+- Develop industry-ready skills alongside college  
+- Contribute to open-source projects in the future  
+
+---
+
+### 📌 GitHub Philosophy
+> Learn → Build → Commit → Improve → Repeat
+
+Consistency matters more than perfection.
