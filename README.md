@@ -10,15 +10,17 @@ Currently focusing on strong fundamentals and real-world projects.
 
 ### 🔧 Tech I’m Working With
 - **Languages:** Python, C
-- **Core CS:** Programming fundamentals, DSA (beginner)
-- **Tools:** Git, GitHub, VS Code
+- **Database:** Mysql
+- **Core CS:** Programming, DSA
+- **Tools:** Git, GitHub, VS Code, Android studio
 - **Interests:** App Development, AI-assisted tools, Automation, Startups
 
 ---
 
 ### 🌱 Currently Learning
 - Python for applications & automation  
-- C for core computer science fundamentals  
+- C for core computer science fundamentals
+- Database and cloud computing  
 - Git & GitHub for version control  
 - Problem-solving through mini projects  
 
